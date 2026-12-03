@@ -13,4 +13,35 @@
 .page {
   min-inline-size: 320px;
   min-block-size: 100dvb;
+  font-family: var(--main-text-font), sans-serif;
+  font-variation-settings: 'wght' var(--card-text-fontweight);
+  background-image: var(--page-bg-gradient);
+  background-size: cover;
+}
+
+.header {
+  width: var(--block-width);
+  margin: 100px auto;
+  padding: clamp(122px, 7.57rem + 0.75vw, 130px) 0px;
+  background-color: #fff;
+  border: 2px solid #000;
+}
+
+.logo {
+  font-family: 'PressStart2P', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.header__title {
+  font-size: clamp(49px, 2.71rem + 1.5vw, 65px)
+}
+
+.header__subtitle {
+  font-size: clamp(14px, 0.868rem + 0.8vw, 23px);
 }
