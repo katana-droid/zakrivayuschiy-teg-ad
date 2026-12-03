@@ -300,6 +300,38 @@ dialog svg {
   animation: sparks-fade 0.3s ease-in 0.3s 1;
 }
 
+.image-sepia {
+  filter: sepia(0.8);
+}
+
+.image-gray {
+  filter: grayscale(0.7);
+}
+
+.image-brightness {
+  filter: brightness(0.4);
+}
+
+.image-contrast {
+  filter: contrast(1.5);
+}
+
+.image-saturate-brightness {
+  filter: saturate(1.5) brightness(1.5) contrast(2);
+}
+
+.image-blur {
+  filter: blur(5px);
+}
+
+.img-rotate-invert {
+  filter: hue-rotate(180deg) invert(1);
+}
+
+.image-sepia-brightness-blur {
+  filter: sepia(0.9) brightness(1.1) blur(3px);
+}
+
 @media (width <= 375px) {
   .main__button-saver {
     flex-direction: column;
