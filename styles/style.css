@@ -242,7 +242,7 @@ dialog svg {
 }
 
 .sparks {
-  opacity: 0; 
+  opacity: 0;
 }
 
 .contour {
@@ -293,7 +293,7 @@ dialog svg {
 }
 
 .like-icon.is-liked .heart {
-  animation: heart-scale 0.3s ease-in 0.1s 1; 
+  animation: heart-scale 0.3s ease-in 0.1s 1;
 }
 
 .like-icon.is-liked .sparks {
